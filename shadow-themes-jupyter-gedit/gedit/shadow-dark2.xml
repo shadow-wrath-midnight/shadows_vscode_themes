@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme id="shadow-dark2" name="Shadow Dark 2" version="1.0">
+  <author>Shadow</author>
+  <description>Shadow Dark 2</description>
+  <style name="text" foreground="#eee6f5" background="#241a2e"/>
+  <style name="cursor" foreground="#ff4fd8"/>
+  <style name="selection" foreground="#ffffff" background="#7a2a68"/>
+  <style name="current-line" background="#30233d"/>
+  <style name="line-numbers" foreground="#8d8598" background="#1d1526"/>
+  <style name="current-line-number" foreground="#ff4fd8" background="#1d1526"/>
+  <style name="bracket-match" foreground="#ff4fd8" background="#30233d" bold="true"/>
+  <style name="search-match" foreground="#eee6f5" background="#30233d"/>
+  <style name="def:comment" foreground="#5fa8d3" italic="true"/>
+  <style name="def:doc-comment" foreground="#5fa8d3"/>
+  <style name="def:string" foreground="#ff6b7d"/>
+  <style name="def:keyword" foreground="#ff4fd8" bold="true"/>
+  <style name="def:statement" foreground="#ff4fd8" bold="true"/>
+  <style name="def:preprocessor" foreground="#3d9be9"/>
+  <style name="def:number" foreground="#c79bff"/>
+  <style name="def:decimal" foreground="#c79bff"/>
+  <style name="def:floating-point" foreground="#c79bff"/>
+  <style name="def:base-n-integer" foreground="#c79bff"/>
+  <style name="def:special-char" foreground="#c79bff"/>
+  <style name="def:boolean" foreground="#ff4fd8"/>
+  <style name="def:special-constant" foreground="#ff4fd8"/>
+  <style name="def:function" foreground="#3d9be9"/>
+  <style name="def:type" foreground="#3d9be9"/>
+  <style name="def:builtin" foreground="#b388ff"/>
+  <style name="python:builtin-function" foreground="#b388ff"/>
+  <style name="python:builtin-object" foreground="#b388ff"/>
+  <style name="python:builtin-constant" foreground="#ff4fd8"/>
+</style-scheme>

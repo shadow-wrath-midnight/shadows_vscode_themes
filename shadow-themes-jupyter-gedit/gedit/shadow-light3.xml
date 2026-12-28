@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme id="shadow-light3" name="Shadow Light 3" version="1.0">
+  <author>Shadow</author>
+  <description>Shadow Light 3</description>
+  <style name="text" foreground="#1f1a24" background="#ebebee"/>
+  <style name="cursor" foreground="#c4158f"/>
+  <style name="selection" foreground="#1f1a24" background="#f3c4e6"/>
+  <style name="current-line" background="#e2e2e7"/>
+  <style name="line-numbers" foreground="#6b6372" background="#e0e0e5"/>
+  <style name="current-line-number" foreground="#c4158f" background="#e0e0e5"/>
+  <style name="bracket-match" foreground="#c4158f" background="#d7d7dd" bold="true"/>
+  <style name="search-match" foreground="#1f1a24" background="#d7d7dd"/>
+  <style name="def:comment" foreground="#175f8a" italic="true"/>
+  <style name="def:doc-comment" foreground="#175f8a"/>
+  <style name="def:string" foreground="#bd2239"/>
+  <style name="def:keyword" foreground="#b8128a" bold="true"/>
+  <style name="def:statement" foreground="#b8128a" bold="true"/>
+  <style name="def:preprocessor" foreground="#1259a0"/>
+  <style name="def:number" foreground="#6a30c2"/>
+  <style name="def:decimal" foreground="#6a30c2"/>
+  <style name="def:floating-point" foreground="#6a30c2"/>
+  <style name="def:base-n-integer" foreground="#6a30c2"/>
+  <style name="def:special-char" foreground="#6a30c2"/>
+  <style name="def:boolean" foreground="#b8128a"/>
+  <style name="def:special-constant" foreground="#b8128a"/>
+  <style name="def:function" foreground="#1259a0"/>
+  <style name="def:type" foreground="#1259a0"/>
+  <style name="def:builtin" foreground="#6a30c2"/>
+  <style name="python:builtin-function" foreground="#6a30c2"/>
+  <style name="python:builtin-object" foreground="#6a30c2"/>
+  <style name="python:builtin-constant" foreground="#b8128a"/>
+</style-scheme>
