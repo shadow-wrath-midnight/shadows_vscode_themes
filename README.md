@@ -9,7 +9,7 @@ Open the Command Palette, run Preferences: Color Theme, and choose one of the Sh
 
 
 
-Theme	Background
+# Theme	Background
 
 Dark 1	Dark gray, like the sheets
 
@@ -23,4 +23,6 @@ Light 2	Pale lavender
 
 Light 3	Light gray
 
+
+# The other folder has gedit color schemes  and  Jupyter stylesheets
 
